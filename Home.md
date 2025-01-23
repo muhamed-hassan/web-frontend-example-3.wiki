@@ -1,3 +1,5 @@
+![the_dark_rider_by_calaronai_di324do-pre](https://github.com/user-attachments/assets/9948ea01-b012-4115-8a46-9d080a27be1b)
+
 # Prerequisites:
 
 * [Chrome browser](https://en.wikipedia.org/wiki/Google_Chrome)
