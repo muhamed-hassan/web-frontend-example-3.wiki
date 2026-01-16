@@ -1,4 +1,6 @@
-![the_dark_rider_by_calaronai_di324do-pre](https://github.com/user-attachments/assets/9948ea01-b012-4115-8a46-9d080a27be1b)
+![l85BYI](https://github.com/user-attachments/assets/44f0f52d-2eb5-46d0-b060-c9fbe77a5d3d)
+
+***
 
 # Prerequisites:
 
